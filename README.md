@@ -9,7 +9,7 @@ RG-HGR is a reliability-guided graph–Mamba framework that recognizes dynamic h
 *This repository accompanies a paper under double-blind review, so author information is withheld.*
 
 <p align="center">
-  <img src="assets/robot_setup.png" width="420" alt="Kinova Gen3 arm on a mobile base with a vision sensor, objects and the operator's gesture">
+  <img src="assets/robot_setup.jpeg" width="420" alt="Kinova Gen3 arm on a mobile base with a vision sensor, objects and the operator's gesture">
   <br>
   <em>Experimental setup: Kinova Gen3 arm on a mobile base, vision sensor, manipulation objects and the operator's gesture.</em>
 </p>
